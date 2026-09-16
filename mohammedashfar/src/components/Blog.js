@@ -1,28 +1,61 @@
 import React, { useState } from 'react';
-import "bootstrap/dist/css/bootstrap.min.css";
-import "../Stylesheet.css";
-import polymer from "../images/Polymer-01.jpg";
-import tcs from "../images/tcscertificate.png" // Ensure the path is correct
+import 'bootstrap/dist/css/bootstrap.min.css';
+import '../Stylesheet.css';
+import polymer from '../images/Polymer-01.jpg';
+import tcs from '../images/tcscertificate.png';
+import cisco from '../images/cisco.png';
+import hackerrankSql from '../images/sql_basic certificate (1).png';
+import plantbreeding from '../images/plant breeding.jpg';
 const blogPostsData = [
   {
     id: 1,
-    title: "Polymer coated urea fertilizer ",
-    category: "agriculture",
-    date: "10/1/2025",
-    content: "Exploring the intersection of technology and agriculture to create innovative solutions for modern farming challenges.",
+    title: 'Polymer coated urea fertilizer',
+    category: 'paper publication',
+    date: '10/1/2025',
+    content:
+      'Exploring the intersection of technology and agriculture to create innovative solutions for modern farming challenges.',
     imageUrl: polymer,
-    link: "https://jchr.org/index.php/JCHR/article/view/12804"
+    link: 'https://jchr.org/index.php/JCHR/article/view/12804',
   },
-{
-  id: 2,
-  title: "TCS CodeVita Season 13",
-  category: "technology",
-  date: "10/1/2025",
-  content: "Secured a Global Rank of 11,959 in TCS CodeVita Season 13.",
-  imageUrl: tcs,
-  link: tcs
-}
-  
+  {
+    id: 2,
+    title: 'TCS CodeVita Season 13',
+    category: 'certificates', 
+    date: '10/1/2025',
+    content: 'Secured a Global Rank of 11,959 in TCS CodeVita Season 13.',
+    imageUrl: tcs,
+    link: tcs,
+  },
+  {
+    id: 3,
+    title: 'Cisco Certified Network Associate (CCNA) Certification',
+    category: 'certificates',
+    date: '10/1/2025',
+    content:
+      'In this course, I gained a solid understanding of modern AI technologies, deep learning, and neural networks.',
+    imageUrl: cisco,
+    link: cisco,
+  },
+  {
+    id: 4,
+    title: 'SQL (Basic) Certificate',
+    category: 'certificates',
+    date: '10/2/2025',
+    content:
+      'Earned the SQL (Basic) certificate on HackerRank after successfully completing the assessment.',
+    imageUrl: hackerrankSql,
+    link: 'https://www.hackerrank.com/certificates/iframe/abdd4707df82',
+  },
+  {
+    id: 5,
+    title: 'plant breeding',
+    category: 'certificates',
+    date: '10/2/2025',
+    content:
+      'Earned the plant breeding certificate after successfully completing the assessment and course.',
+    imageUrl: plantbreeding,
+    link: plantbreeding,
+  },
 ];
 
 const Blog = ({ isActive }) => {
@@ -38,7 +71,7 @@ const Blog = ({ isActive }) => {
     setSelectOpen(false);
   };
 
-  const categories = ['all', 'technology', 'web development', 'agriculture'];
+  const categories = ['all', 'certificates', 'paper publication'];
 
   return (
     <article className={`blog ${isActive ? 'active' : ''}`} data-page="blog">
