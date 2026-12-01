@@ -82,7 +82,7 @@ const Resume = ({ isActive }) => {
 
           <section className="resume-download" style={{ textAlign: 'center', margin: '30px 0' }}>
             <a
-              href="https://drive.google.com/file/d/1CfidgjDKBzi8afNejqWaAGMdjZHk324L/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1xTLXYAaeMqzbLCmyz8Y8Wb4fZ0qc2scl/view?usp=sharing"
               className="form-btn"
               target="blank"
               rel="noopener noreferrer"
