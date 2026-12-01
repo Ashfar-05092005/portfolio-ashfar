@@ -1346,6 +1346,11 @@ textarea.form-input::-webkit-resizer { display: none; }
   transition: var(--transition-1);
 }
 
+.resume-download .form-btn {
+  width: fit-content;
+  margin-inline: auto;
+}
+
 .form-btn::before {
   content: "";
   position: absolute;
